@@ -1,0 +1,154 @@
+[
+  {
+    "id": "Q01",
+    "question": "Sinh viên được đăng ký tối đa bao nhiêu tín chỉ một kỳ?",
+    "expected_source": "quy_che_dao_tao.pdf",
+    "expected_page": 1,
+    "evidence": "24 tín chỉ",
+    "expected_answer": "24 tín chỉ"
+  },
+  {
+    "id": "Q02",
+    "question": "Em muốn bỏ một môn đã đăng ký thì được thực hiện trong bao lâu?",
+    "expected_source": "quy_che_dao_tao.pdf",
+    "expected_page": 1,
+    "evidence": "14 ngày đầu của học kỳ",
+    "expected_answer": "14 ngày đầu của học kỳ"
+  },
+  {
+    "id": "Q03",
+    "question": "Em cần đi học bao nhiêu phần trăm số buổi để được thi cuối kỳ?",
+    "expected_source": "quy_che_dao_tao.pdf",
+    "expected_page": 2,
+    "evidence": "80% số buổi học",
+    "expected_answer": "Ít nhất 80% số buổi học"
+  },
+  {
+    "id": "Q04",
+    "question": "Nếu nghi ngờ điểm thi bị chấm sai thì có bao lâu để gửi đơn?",
+    "expected_source": "quy_che_dao_tao.pdf",
+    "expected_page": 2,
+    "evidence": "7 ngày làm việc",
+    "expected_answer": "7 ngày làm việc từ ngày công bố điểm"
+  },
+  {
+    "id": "Q05",
+    "question": "Điểm trung bình tích lũy tối thiểu để tốt nghiệp là bao nhiêu?",
+    "expected_source": "quy_che_dao_tao.pdf",
+    "expected_page": 3,
+    "evidence": "2,00 trở lên",
+    "expected_answer": "2,00 trên thang 4 (cùng các điều kiện khác)"
+  },
+  {
+    "id": "Q06",
+    "question": "Điểm GPA và rèn luyện để xét học bổng là bao nhiêu?",
+    "expected_source": "hoc_bong.pdf",
+    "expected_page": 1,
+    "evidence": "3,20 trở lên và điểm rèn luyện từ 80",
+    "expected_answer": "GPA từ 3,20; rèn luyện từ 80"
+  },
+  {
+    "id": "Q07",
+    "question": "Sinh viên đạt thành tích xuất sắc nhận được bao nhiêu tiền thưởng học tập?",
+    "expected_source": "hoc_bong.pdf",
+    "expected_page": 2,
+    "evidence": "8.000.000 đồng",
+    "expected_answer": "8.000.000 đồng mỗi học kỳ"
+  },
+  {
+    "id": "Q08",
+    "question": "Hạn nộp hồ sơ xin học bổng tính từ ngày có kết quả học tập là bao lâu?",
+    "expected_source": "hoc_bong.pdf",
+    "expected_page": 3,
+    "evidence": "15 ngày sau ngày công bố kết quả học tập",
+    "expected_answer": "15 ngày sau ngày công bố kết quả học tập"
+  },
+  {
+    "id": "Q09",
+    "question": "Một tín chỉ có giá bao nhiêu tiền?",
+    "expected_source": "hoc_phi.pdf",
+    "expected_page": 1,
+    "evidence": "850.000 đồng",
+    "expected_answer": "850.000 đồng/tín chỉ"
+  },
+  {
+    "id": "Q10",
+    "question": "Khi nào em phải nộp tiền học sau khi kỳ học bắt đầu?",
+    "expected_source": "hoc_phi.pdf",
+    "expected_page": 2,
+    "evidence": "30 ngày kể từ ngày bắt đầu học kỳ chính",
+    "expected_answer": "Trong 30 ngày từ ngày bắt đầu học kỳ chính"
+  },
+  {
+    "id": "Q11",
+    "question": "Em gặp khó khăn tài chính thì có thể xin hoãn đóng học phí bao lâu?",
+    "expected_source": "hoc_phi.pdf",
+    "expected_page": 2,
+    "evidence": "tối đa 20 ngày",
+    "expected_answer": "Tối đa 20 ngày, cần được phê duyệt"
+  },
+  {
+    "id": "Q12",
+    "question": "Nếu trường hủy lớp môn học đã đóng tiền thì được hoàn lại bao nhiêu?",
+    "expected_source": "hoc_phi.pdf",
+    "expected_page": 3,
+    "evidence": "hoàn trả 100%",
+    "expected_answer": "100% học phí học phần bị hủy"
+  },
+  {
+    "id": "Q13",
+    "question": "Em có thể mượn cùng lúc bao nhiêu sách và trong bao lâu?",
+    "expected_source": "quy_che_sinh_vien.pdf",
+    "expected_page": 1,
+    "evidence": "5 cuốn sách trong 21 ngày",
+    "expected_answer": "5 cuốn trong 21 ngày"
+  },
+  {
+    "id": "Q14",
+    "question": "Làm mất thẻ sinh viên thì làm lại tốn bao nhiêu?",
+    "expected_source": "quy_che_sinh_vien.pdf",
+    "expected_page": 2,
+    "evidence": "50.000 đồng",
+    "expected_answer": "50.000 đồng"
+  },
+  {
+    "id": "Q15",
+    "question": "Em muốn tạm nghỉ học một thời gian thì bảo lưu được mấy kỳ liên tục?",
+    "expected_source": "quy_che_sinh_vien.pdf",
+    "expected_page": 3,
+    "evidence": "2 học kỳ liên tiếp",
+    "expected_answer": "Tối đa 2 học kỳ liên tiếp mỗi lần được duyệt"
+  },
+  {
+    "id": "Q16",
+    "question": "Em cần đạt kết quả học tập thế nào để được nhận hỗ trợ khuyến khích học tập?",
+    "expected_source": "hoc_bong.pdf",
+    "expected_page": 1,
+    "evidence": "3,20 trở lên",
+    "expected_answer": "GPA từ 3,20, rèn luyện từ 80, ít nhất 15 tín chỉ và không điểm F"
+  },
+  {
+    "id": "Q17",
+    "question": "Cách sửa động cơ ô tô như thế nào?",
+    "expected_source": null,
+    "expected_page": null,
+    "evidence": null,
+    "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+  },
+  {
+    "id": "Q18",
+    "question": "Giá vé máy bay từ Hà Nội đi Tokyo là bao nhiêu?",
+    "expected_source": null,
+    "expected_page": null,
+    "evidence": null,
+    "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+  },
+  {
+    "id": "Q19",
+    "question": "Mật khẩu wifi của trường là gì?",
+    "expected_source": null,
+    "expected_page": null,
+    "evidence": null,
+    "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+  }
+]
