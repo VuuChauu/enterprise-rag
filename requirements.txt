@@ -3,3 +3,5 @@ sentence-transformers
 numpy
 qdrant-client
 ollama
+rank-bm25
+langchain-text-splitters

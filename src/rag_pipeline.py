@@ -1,6 +1,6 @@
-
 from time import perf_counter
-
+from src.hybrid_search import HybridSearch
+from src.bm25_search import BM25Search
 from src.embedding import EmbeddingModel
 from src.vector_store import VectorStore
 from src.prompt_builder import build_messages
@@ -9,7 +9,13 @@ from src.llm import LLMClient
 
 class RAGPipeline:
 
-    def __init__(self, top_k: int = 5):
+    
+    def __init__(
+        self,
+        top_k: int = 5,
+        mode: str = "dense",
+        candidate_k: int = 15
+    ):
 
         self.top_k = top_k
 
@@ -18,6 +24,20 @@ class RAGPipeline:
         self.llm = LLMClient()
 
         self.vector_store = VectorStore()
+
+        try:
+
+            self.retriever = HybridSearch(
+                embedder=self.embedder,
+                vector_store=self.vector_store,
+                mode=mode,
+                candidate_k=candidate_k
+            )
+
+        except Exception:
+            self.vector_store.close()
+            raise
+
 
     def ask(self, question: str) -> dict:
 
@@ -28,14 +48,9 @@ class RAGPipeline:
 
         start_time = perf_counter()
 
-        # Embedding question
-        query_vector = self.embedder.embed_query(
-            question
-        )
-
         # Retrieve relevant chunks
-        contexts = self.vector_store.search(
-            query_vector,
+        contexts = self.retriever.search(
+            question,
             top_k=self.top_k
         )
 
@@ -116,7 +131,8 @@ class RAGPipeline:
                     "source": context["source"],
                     "page": context["page"],
                     "text": context["text"],
-                    "score": context["score"]
+                    "score": context["score"],
+                    "score_type": context.get("score_type", "cosine")
                 })
 
         end_time = perf_counter()
