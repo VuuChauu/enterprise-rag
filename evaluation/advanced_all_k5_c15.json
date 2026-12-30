@@ -4,31 +4,31 @@
   "results": {
     "dense": {
       "positive_cases": 16,
-      "hit_at_1": 0.6875,
+      "hit_at_1": 0.8125,
       "hit_at_k": 0.9375,
-      "mrr": 0.8020833333333334,
-      "mean_latency_ms": 16.527956213394646
+      "mrr": 0.875,
+      "mean_latency_ms": 16.47976251115324
     },
     "bm25": {
       "positive_cases": 16,
-      "hit_at_1": 0.875,
+      "hit_at_1": 0.6875,
       "hit_at_k": 0.9375,
-      "mrr": 0.8958333333333334,
-      "mean_latency_ms": 0.27791874163085595
+      "mrr": 0.79375,
+      "mean_latency_ms": 0.2873124831239693
     },
     "hybrid": {
       "positive_cases": 16,
-      "hit_at_1": 0.625,
+      "hit_at_1": 0.6875,
       "hit_at_k": 1.0,
-      "mrr": 0.7916666666666666,
-      "mean_latency_ms": 16.065887495642528
+      "mrr": 0.8333333333333334,
+      "mean_latency_ms": 16.575581263168715
     },
     "rerank": {
       "positive_cases": 16,
       "hit_at_1": 1.0,
       "hit_at_k": 1.0,
       "mrr": 1.0,
-      "mean_latency_ms": 502.95489998097764
+      "mean_latency_ms": 463.52458123874385
     }
   }
 }

@@ -1,33 +1,34 @@
+from langchain_text_splitters import (
+    RecursiveCharacterTextSplitter
+)
 
 def split_text(
     text: str,
     chunk_size: int = 500,
     overlap: int = 100
 ) -> list[str]:
-    """Split text using a sliding window."""
 
     if chunk_size <= 0:
-        raise ValueError("chunk_size must be positive")
+        raise ValueError("Invalid chunk_size")
 
     if not 0 <= overlap < chunk_size:
         raise ValueError("Invalid overlap")
 
-    chunks = []
-    start = 0
+    splitter = RecursiveCharacterTextSplitter(
+        chunk_size=chunk_size,
+        chunk_overlap=overlap,
+        length_function=len,
+        separators=[
+            "\n\n",
+            "\n",
+            ". ",
+            "; ",
+            " ",
+            ""
+        ]
+    )
 
-    while start < len(text):
-        end = min(start + chunk_size, len(text))
-        chunk = text[start:end].strip()
-
-        if chunk:
-            chunks.append(chunk)
-
-        if end == len(text):
-            break
-
-        start += chunk_size - overlap
-
-    return chunks
+    return splitter.split_text(text)
 
 
 def split_documents(

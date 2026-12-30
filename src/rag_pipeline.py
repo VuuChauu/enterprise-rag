@@ -62,6 +62,10 @@ class RAGPipeline:
                 "answerable": False,
                 "answer": "Không tìm thấy tài liệu phù hợp.",
                 "sources": [],
+                "retrieved_contexts": [],
+                "retrieval_ms": (
+                    retrieval_time - start_time
+                ) * 1000,
                 "latency_ms": (
                     perf_counter() - start_time
                 ) * 1000
@@ -142,6 +146,7 @@ class RAGPipeline:
             "answerable": answerable,
             "answer": answer,
             "sources": sources,
+            "retrieved_contexts": contexts,
             "retrieval_ms": (
                 retrieval_time - start_time
             ) * 1000,

@@ -1,0 +1,1391 @@
+{
+  "mode": "dense",
+  "top_k": 5,
+  "candidate_k": 15,
+  "cases": [
+    {
+      "case": {
+        "id": "Q01",
+        "question": "Sinh viên được đăng ký tối đa bao nhiêu tín chỉ một kỳ?",
+        "expected_source": "quy_che_dao_tao.pdf",
+        "expected_page": 1,
+        "evidence": "24 tín chỉ",
+        "expected_answer": "24 tín chỉ"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên được đăng ký tối đa 24 tín chỉ một kỳ",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đăng ký học phần Điều 1. Khối lượng học tập Trong học kỳ chính, sinh viên được đăng ký tối đa 24 tín chỉ và tối thiểu 12 tín chỉ. Sinh viên đang ở học kỳ cuối có thể đăng ký dưới mức tối thiểu nếu đã hoàn thành các học phần còn lại theo chương trình đào tạo. Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2",
+            "score": 0.8935548907678503,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đăng ký học phần Điều 1. Khối lượng học tập Trong học kỳ chính, sinh viên được đăng ký tối đa 24 tín chỉ và tối thiểu 12 tín chỉ. Sinh viên đang ở học kỳ cuối có thể đăng ký dưới mức tối thiểu nếu đã hoàn thành các học phần còn lại theo chương trình đào tạo. Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2",
+            "score": 0.8935548907678503,
+            "dense_score": 0.8935548907678503,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8759259013046404,
+            "dense_score": 0.8759259013046404,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8593498208594303,
+            "dense_score": 0.8593498208594303,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p1_c0",
+            "source": "hoc_phi.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Đơn giá và cách tính học phí Điều 1. Đơn giá tín chỉ Đơn giá học phí chuẩn là 850.000 đồng mỗi tín chỉ đối với sinh viên đại học chính quy. Học phí học kỳ được tính dựa trên số tín chỉ đăng ký và các khoản phí riêng nếu có. Điều 2. Thông báo học phí Phòng tài chính công bố số tiền phải nộp trên cổng sinh viên sau khi kết thúc đợt đăng ký học phần",
+            "score": 0.8564692359000904,
+            "dense_score": 0.8564692359000904,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8499294871497542,
+            "dense_score": 0.8499294871497542,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 26.81730000040261,
+        "latency_ms": 2686.992700000701
+      }
+    },
+    {
+      "case": {
+        "id": "Q02",
+        "question": "Em muốn bỏ một môn đã đăng ký thì được thực hiện trong bao lâu?",
+        "expected_source": "quy_che_dao_tao.pdf",
+        "expected_page": 1,
+        "evidence": "14 ngày đầu của học kỳ",
+        "expected_answer": "14 ngày đầu của học kỳ"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.878297641609487,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.878297641609487,
+            "dense_score": 0.878297641609487,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p1_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": ". Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3. Sử dụng không gian học tập Sinh viên giữ trật tự trong khu vực tự học, không làm hư hỏng thiết bị và trả lại tài nguyên đúng vị trí. Phòng học nhóm được đăng ký trước trên hệ thống quản lý không gian. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8520364393113842,
+            "dense_score": 0.8520364393113842,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8509087680864169,
+            "dense_score": 0.8509087680864169,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8491043685552797,
+            "dense_score": 0.8491043685552797,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đăng ký học phần Điều 1. Khối lượng học tập Trong học kỳ chính, sinh viên được đăng ký tối đa 24 tín chỉ và tối thiểu 12 tín chỉ. Sinh viên đang ở học kỳ cuối có thể đăng ký dưới mức tối thiểu nếu đã hoàn thành các học phần còn lại theo chương trình đào tạo. Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2",
+            "score": 0.8468013370887756,
+            "dense_score": 0.8468013370887756,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 18.382899994321633,
+        "latency_ms": 3691.319999998086
+      }
+    },
+    {
+      "case": {
+        "id": "Q03",
+        "question": "Em cần đi học bao nhiêu phần trăm số buổi để được thi cuối kỳ?",
+        "expected_source": "quy_che_dao_tao.pdf",
+        "expected_page": 2,
+        "evidence": "80% số buổi học",
+        "expected_answer": "Ít nhất 80% số buổi học"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên phải tham dự ít nhất 80% số buổi học để đủ điều kiện dự thi cuối kỳ.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đánh giá và thi cử Điều 4. Điều kiện dự thi Sinh viên phải tham dự ít nhất 80% số buổi học để đủ điều kiện dự thi cuối kỳ. Giảng viên công bố các yêu cầu đánh giá bổ sung trong đề cương chi tiết của từng học phần. Điều 5. Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm",
+            "score": 0.8587951675052677,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đánh giá và thi cử Điều 4. Điều kiện dự thi Sinh viên phải tham dự ít nhất 80% số buổi học để đủ điều kiện dự thi cuối kỳ. Giảng viên công bố các yêu cầu đánh giá bổ sung trong đề cương chi tiết của từng học phần. Điều 5. Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm",
+            "score": 0.8587951675052677,
+            "dense_score": 0.8587951675052677,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đăng ký học phần Điều 1. Khối lượng học tập Trong học kỳ chính, sinh viên được đăng ký tối đa 24 tín chỉ và tối thiểu 12 tín chỉ. Sinh viên đang ở học kỳ cuối có thể đăng ký dưới mức tối thiểu nếu đã hoàn thành các học phần còn lại theo chương trình đào tạo. Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2",
+            "score": 0.8569322263382616,
+            "dense_score": 0.8569322263382616,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm. Phòng khảo thí tiếp nhận yêu cầu trên cổng sinh viên và thông báo kết quả sau khi hoàn tất việc kiểm tra. Điều 6. Đánh giá học phần Điểm tổng kết được tính theo trọng số công bố trong đề cương. Sinh viên cần hoàn thành các bài tập bắt buộc và bài kiểm tra giữa kỳ nếu học phần có quy định. Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng",
+            "score": 0.8547499960871259,
+            "dense_score": 0.8547499960871259,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8488233099220955,
+            "dense_score": 0.8488233099220955,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8430365482108976,
+            "dense_score": 0.8430365482108976,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 17.22189999418333,
+        "latency_ms": 3909.4796999997925
+      }
+    },
+    {
+      "case": {
+        "id": "Q04",
+        "question": "Nếu nghi ngờ điểm thi bị chấm sai thì có bao lâu để gửi đơn?",
+        "expected_source": "quy_che_dao_tao.pdf",
+        "expected_page": 2,
+        "evidence": "7 ngày làm việc",
+        "expected_answer": "7 ngày làm việc từ ngày công bố điểm"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Nếu nghi ngờ điểm thi bị chấm sai, sinh viên phải nộp đơn phúc khảo trong vòng 7 ngày làm việc kể từ ngày công bố điểm.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm. Phòng khảo thí tiếp nhận yêu cầu trên cổng sinh viên và thông báo kết quả sau khi hoàn tất việc kiểm tra. Điều 6. Đánh giá học phần Điểm tổng kết được tính theo trọng số công bố trong đề cương. Sinh viên cần hoàn thành các bài tập bắt buộc và bài kiểm tra giữa kỳ nếu học phần có quy định. Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng",
+            "score": 0.8572566837379142,
+            "score_type": "cosine"
+          },
+          {
+            "id": 3,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đánh giá và thi cử Điều 4. Điều kiện dự thi Sinh viên phải tham dự ít nhất 80% số buổi học để đủ điều kiện dự thi cuối kỳ. Giảng viên công bố các yêu cầu đánh giá bổ sung trong đề cương chi tiết của từng học phần. Điều 5. Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm",
+            "score": 0.8398872797706662,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm. Phòng khảo thí tiếp nhận yêu cầu trên cổng sinh viên và thông báo kết quả sau khi hoàn tất việc kiểm tra. Điều 6. Đánh giá học phần Điểm tổng kết được tính theo trọng số công bố trong đề cương. Sinh viên cần hoàn thành các bài tập bắt buộc và bài kiểm tra giữa kỳ nếu học phần có quy định. Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng",
+            "score": 0.8572566837379142,
+            "dense_score": 0.8572566837379142,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8479985876776039,
+            "dense_score": 0.8479985876776039,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đánh giá và thi cử Điều 4. Điều kiện dự thi Sinh viên phải tham dự ít nhất 80% số buổi học để đủ điều kiện dự thi cuối kỳ. Giảng viên công bố các yêu cầu đánh giá bổ sung trong đề cương chi tiết của từng học phần. Điều 5. Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm",
+            "score": 0.8398872797706662,
+            "dense_score": 0.8398872797706662,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p2_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 2,
+            "text": ". Sinh viên có thể chọn nhận bản điện tử hoặc nhận bản giấy tại bộ phận hành chính. Điều 6. Cập nhật thông tin Sinh viên cần cập nhật địa chỉ liên hệ và số điện thoại khi có thay đổi. Yêu cầu sửa tên hoặc ngày sinh phải kèm giấy tờ xác minh phù hợp. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8383392220056562,
+            "dense_score": 0.8383392220056562,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p3_c1",
+            "source": "hoc_phi.pdf",
+            "page": 3,
+            "text": ". Khoản tiền có thể được chuyển vào tài khoản hoặc bù trừ vào nghĩa vụ tài chính tiếp theo theo lựa chọn được xác nhận. Điều 9. Điều chỉnh hóa đơn Nếu thông tin hóa đơn sai, sinh viên gửi yêu cầu điều chỉnh kèm chứng từ thanh toán. Phòng tài chính kiểm tra hồ sơ trước khi cập nhật thông tin trên hệ thống. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8354129099195806,
+            "dense_score": 0.8354129099195806,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 20.66490000288468,
+        "latency_ms": 4382.492999997339
+      }
+    },
+    {
+      "case": {
+        "id": "Q05",
+        "question": "Điểm trung bình tích lũy tối thiểu để tốt nghiệp là bao nhiêu?",
+        "expected_source": "quy_che_dao_tao.pdf",
+        "expected_page": 3,
+        "evidence": "2,00 trở lên",
+        "expected_answer": "2,00 trên thang 4 (cùng các điều kiện khác)"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Điểm trung bình tích lũy tối thiểu để tốt nghiệp là 2,00 trên thang điểm 4.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8890350067395143,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8890350067395143,
+            "dense_score": 0.8890350067395143,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Cảnh báo học tập và tốt nghiệp Điều 7. Cảnh báo học tập Sinh viên có điểm trung bình học kỳ dưới 1,50 trên thang điểm 4 sẽ nhận cảnh báo học tập. Cố vấn học tập hỗ trợ sinh viên lập kế hoạch học lại, điều chỉnh số môn đăng ký và theo dõi tiến độ. Điều 8",
+            "score": 0.8488401379349426,
+            "dense_score": 0.8488401379349426,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Phúc khảo Đơn phúc khảo điểm thi phải được nộp trong vòng 7 ngày làm việc kể từ ngày công bố điểm. Phòng khảo thí tiếp nhận yêu cầu trên cổng sinh viên và thông báo kết quả sau khi hoàn tất việc kiểm tra. Điều 6. Đánh giá học phần Điểm tổng kết được tính theo trọng số công bố trong đề cương. Sinh viên cần hoàn thành các bài tập bắt buộc và bài kiểm tra giữa kỳ nếu học phần có quy định. Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng",
+            "score": 0.8337856415488335,
+            "dense_score": 0.8337856415488335,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c0",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Học bổng khuyến khích học tập Điều 1. Tiêu chí xét cấp Học bổng khuyến khích học tập yêu cầu GPA học kỳ từ 3,20 trở lên và điểm rèn luyện từ 80 điểm trở lên. Sinh viên phải hoàn thành ít nhất 15 tín chỉ trong học kỳ được xét và không có học phần bị điểm F. Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện",
+            "score": 0.8333912871196008,
+            "dense_score": 0.8333912871196008,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c1",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện. Nếu các ứng viên có kết quả bằng nhau, hội đồng ưu tiên người có số tín chỉ tích lũy trong học kỳ cao hơn. Đạt điều kiện tối thiểu không bảo đảm chắc chắn được cấp học bổng. Điều 3. Đối tượng Chính sách áp dụng đối với sinh viên đại học chính quy đang học tập trong học kỳ xét cấp. Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu",
+            "score": 0.829919409298193,
+            "dense_score": 0.829919409298193,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 23.649599999771453,
+        "latency_ms": 4238.3283999952255
+      }
+    },
+    {
+      "case": {
+        "id": "Q06",
+        "question": "Điểm GPA và rèn luyện để xét học bổng là bao nhiêu?",
+        "expected_source": "hoc_bong.pdf",
+        "expected_page": 1,
+        "evidence": "3,20 trở lên và điểm rèn luyện từ 80",
+        "expected_answer": "GPA từ 3,20; rèn luyện từ 80"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Điểm GPA học kỳ phải từ 3,20 trở lên và điểm rèn luyện phải từ 80 điểm trở lên để xét cấp học bổng khuyến khích học tập.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Học bổng khuyến khích học tập Điều 1. Tiêu chí xét cấp Học bổng khuyến khích học tập yêu cầu GPA học kỳ từ 3,20 trở lên và điểm rèn luyện từ 80 điểm trở lên. Sinh viên phải hoàn thành ít nhất 15 tín chỉ trong học kỳ được xét và không có học phần bị điểm F. Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện",
+            "score": 0.8970605467094069,
+            "score_type": "cosine"
+          },
+          {
+            "id": 2,
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện. Nếu các ứng viên có kết quả bằng nhau, hội đồng ưu tiên người có số tín chỉ tích lũy trong học kỳ cao hơn. Đạt điều kiện tối thiểu không bảo đảm chắc chắn được cấp học bổng. Điều 3. Đối tượng Chính sách áp dụng đối với sinh viên đại học chính quy đang học tập trong học kỳ xét cấp. Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu",
+            "score": 0.8659153781217684,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c0",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Học bổng khuyến khích học tập Điều 1. Tiêu chí xét cấp Học bổng khuyến khích học tập yêu cầu GPA học kỳ từ 3,20 trở lên và điểm rèn luyện từ 80 điểm trở lên. Sinh viên phải hoàn thành ít nhất 15 tín chỉ trong học kỳ được xét và không có học phần bị điểm F. Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện",
+            "score": 0.8970605467094069,
+            "dense_score": 0.8970605467094069,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c1",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Điều 2. Nguyên tắc xét chọn Ứng viên được xếp hạng theo kết quả học tập và điểm rèn luyện. Nếu các ứng viên có kết quả bằng nhau, hội đồng ưu tiên người có số tín chỉ tích lũy trong học kỳ cao hơn. Đạt điều kiện tối thiểu không bảo đảm chắc chắn được cấp học bổng. Điều 3. Đối tượng Chính sách áp dụng đối với sinh viên đại học chính quy đang học tập trong học kỳ xét cấp. Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu",
+            "score": 0.8659153781217684,
+            "dense_score": 0.8659153781217684,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c0",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.8519934165042666,
+            "dense_score": 0.8519934165042666,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8442832364579489,
+            "dense_score": 0.8442832364579489,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p3_c0",
+            "source": "hoc_bong.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Hồ sơ và thời gian xét duyệt Điều 7. Thời hạn nộp hồ sơ Sinh viên nộp hồ sơ học bổng chậm nhất 15 ngày sau ngày công bố kết quả học tập học kỳ. Hồ sơ gồm biểu mẫu đăng ký, thông tin tài khoản ngân hàng và giấy tờ bổ sung nếu có yêu cầu. Điều 8. Công bố danh sách Danh sách dự kiến được công bố trên cổng thông tin sinh viên",
+            "score": 0.8305804377981911,
+            "dense_score": 0.8305804377981911,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 16.845800004375633,
+        "latency_ms": 5200.829699999304
+      }
+    },
+    {
+      "case": {
+        "id": "Q07",
+        "question": "Sinh viên đạt thành tích xuất sắc nhận được bao nhiêu tiền thưởng học tập?",
+        "expected_source": "hoc_bong.pdf",
+        "expected_page": 2,
+        "evidence": "8.000.000 đồng",
+        "expected_answer": "8.000.000 đồng mỗi học kỳ"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên đạt thành tích xuất sắc nhận được học bổng 8.000.000 đồng mỗi học kỳ.",
+        "sources": [
+          {
+            "id": 2,
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.8467953033212215,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8505412386715343,
+            "dense_score": 0.8505412386715343,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c0",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.8467953033212215,
+            "dense_score": 0.8467953033212215,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8355690241510922,
+            "dense_score": 0.8355690241510922,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p2_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thẻ sinh viên và hỗ trợ hành chính Điều 4. Cấp lại thẻ Lệ phí cấp lại thẻ sinh viên bị mất là 50.000 đồng. Sinh viên gửi biểu mẫu cấp lại thẻ và xác nhận thông tin cá nhân tại bộ phận hỗ trợ sinh viên. Điều 5. Giấy xác nhận sinh viên Giấy xác nhận sinh viên được xử lý trong 3 ngày làm việc kể từ khi tiếp nhận hồ sơ hợp lệ",
+            "score": 0.8293086490133341,
+            "dense_score": 0.8293086490133341,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8286313746797507,
+            "dense_score": 0.8286313746797507,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 17.457200003264006,
+        "latency_ms": 4382.003900005657
+      }
+    },
+    {
+      "case": {
+        "id": "Q08",
+        "question": "Hạn nộp hồ sơ xin học bổng tính từ ngày có kết quả học tập là bao lâu?",
+        "expected_source": "hoc_bong.pdf",
+        "expected_page": 3,
+        "evidence": "15 ngày sau ngày công bố kết quả học tập",
+        "expected_answer": "15 ngày sau ngày công bố kết quả học tập"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên nộp hồ sơ học bổng chậm nhất 15 ngày sau ngày công bố kết quả học tập học kỳ.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "hoc_bong.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Hồ sơ và thời gian xét duyệt Điều 7. Thời hạn nộp hồ sơ Sinh viên nộp hồ sơ học bổng chậm nhất 15 ngày sau ngày công bố kết quả học tập học kỳ. Hồ sơ gồm biểu mẫu đăng ký, thông tin tài khoản ngân hàng và giấy tờ bổ sung nếu có yêu cầu. Điều 8. Công bố danh sách Danh sách dự kiến được công bố trên cổng thông tin sinh viên",
+            "score": 0.9000987746875637,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_bong.pdf_p3_c0",
+            "source": "hoc_bong.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Hồ sơ và thời gian xét duyệt Điều 7. Thời hạn nộp hồ sơ Sinh viên nộp hồ sơ học bổng chậm nhất 15 ngày sau ngày công bố kết quả học tập học kỳ. Hồ sơ gồm biểu mẫu đăng ký, thông tin tài khoản ngân hàng và giấy tờ bổ sung nếu có yêu cầu. Điều 8. Công bố danh sách Danh sách dự kiến được công bố trên cổng thông tin sinh viên",
+            "score": 0.9000987746875637,
+            "dense_score": 0.9000987746875637,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p3_c1",
+            "source": "hoc_bong.pdf",
+            "page": 3,
+            "text": ". Điều 8. Công bố danh sách Danh sách dự kiến được công bố trên cổng thông tin sinh viên. Sinh viên có thể phản hồi sai sót trong 5 ngày làm việc kể từ ngày công bố danh sách dự kiến. Điều 9. Trách nhiệm của ứng viên Sinh viên phải kê khai trung thực thông tin trong hồ sơ. Hội đồng xét cấp có quyền yêu cầu bổ sung tài liệu xác minh trước khi đưa ra quyết định cuối cùng. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8650293667763622,
+            "dense_score": 0.8650293667763622,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Bảo lưu và hỗ trợ sinh viên Điều 7. Bảo lưu kết quả học tập Thời gian bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt. Sinh viên gửi đơn nêu lý do bảo lưu và các giấy tờ liên quan trước khi tạm dừng học. Điều 8. Quay lại học tập Sinh viên cần gửi yêu cầu quay lại học ít nhất 10 ngày trước khi bắt đầu học kỳ dự kiến",
+            "score": 0.8612566391447166,
+            "dense_score": 0.8612566391447166,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8601507098055782,
+            "dense_score": 0.8601507098055782,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8576485217827179,
+            "dense_score": 0.8576485217827179,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 18.877899994549807,
+        "latency_ms": 4250.715299996955
+      }
+    },
+    {
+      "case": {
+        "id": "Q09",
+        "question": "Một tín chỉ có giá bao nhiêu tiền?",
+        "expected_source": "hoc_phi.pdf",
+        "expected_page": 1,
+        "evidence": "850.000 đồng",
+        "expected_answer": "850.000 đồng/tín chỉ"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Một tín chỉ có giá 850.000 đồng.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "hoc_phi.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Đơn giá và cách tính học phí Điều 1. Đơn giá tín chỉ Đơn giá học phí chuẩn là 850.000 đồng mỗi tín chỉ đối với sinh viên đại học chính quy. Học phí học kỳ được tính dựa trên số tín chỉ đăng ký và các khoản phí riêng nếu có. Điều 2. Thông báo học phí Phòng tài chính công bố số tiền phải nộp trên cổng sinh viên sau khi kết thúc đợt đăng ký học phần",
+            "score": 0.8501928500319543,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_phi.pdf_p1_c0",
+            "source": "hoc_phi.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Đơn giá và cách tính học phí Điều 1. Đơn giá tín chỉ Đơn giá học phí chuẩn là 850.000 đồng mỗi tín chỉ đối với sinh viên đại học chính quy. Học phí học kỳ được tính dựa trên số tín chỉ đăng ký và các khoản phí riêng nếu có. Điều 2. Thông báo học phí Phòng tài chính công bố số tiền phải nộp trên cổng sinh viên sau khi kết thúc đợt đăng ký học phần",
+            "score": 0.8501928500319543,
+            "dense_score": 0.8501928500319543,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c0",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCĐT-01 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY CHẾ ĐÀO TẠO Đăng ký học phần Điều 1. Khối lượng học tập Trong học kỳ chính, sinh viên được đăng ký tối đa 24 tín chỉ và tối thiểu 12 tín chỉ. Sinh viên đang ở học kỳ cuối có thể đăng ký dưới mức tối thiểu nếu đã hoàn thành các học phần còn lại theo chương trình đào tạo. Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2",
+            "score": 0.8217178470843763,
+            "dense_score": 0.8217178470843763,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p1_c1",
+            "source": "hoc_phi.pdf",
+            "page": 1,
+            "text": ". Sinh viên cần đối chiếu thông tin học phần và tổng số tín chỉ trước khi thanh toán. Điều 3. Hình thức thanh toán Sinh viên thanh toán qua cổng thanh toán trực tuyến hoặc chuyển khoản theo thông tin được công bố trên hệ thống. Nội dung giao dịch phải ghi đúng mã sinh viên để việc đối soát được thực hiện chính xác. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8115356410070023,
+            "dense_score": 0.8115356410070023,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Điều 8. Điều kiện tốt nghiệp Để được xét tốt nghiệp, sinh viên cần tích lũy đủ tín chỉ của chương trình, đạt điểm trung bình tích lũy từ 2,00 trở lên trên thang điểm 4 và đáp ứng chuẩn đầu ra. Sinh viên cũng phải hoàn thành các nghĩa vụ theo quy định. Điều 9. Hồ sơ xét tốt nghiệp Sinh viên kiểm tra thông tin cá nhân, kết quả học tập và gửi đăng ký xét tốt nghiệp trong thời gian thông báo. Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh",
+            "score": 0.8091153484168131,
+            "dense_score": 0.8091153484168131,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c0",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.8072076862644637,
+            "dense_score": 0.8072076862644637,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 28.357899995171465,
+        "latency_ms": 3623.765199998161
+      }
+    },
+    {
+      "case": {
+        "id": "Q10",
+        "question": "Khi nào em phải nộp tiền học sau khi kỳ học bắt đầu?",
+        "expected_source": "hoc_phi.pdf",
+        "expected_page": 2,
+        "evidence": "30 ngày kể từ ngày bắt đầu học kỳ chính",
+        "expected_answer": "Trong 30 ngày từ ngày bắt đầu học kỳ chính"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8539228213073935,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8539228213073935,
+            "dense_score": 0.8539228213073935,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8489292990708757,
+            "dense_score": 0.8489292990708757,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p1_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": ". Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3. Sử dụng không gian học tập Sinh viên giữ trật tự trong khu vực tự học, không làm hư hỏng thiết bị và trả lại tài nguyên đúng vị trí. Phòng học nhóm được đăng ký trước trên hệ thống quản lý không gian. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8444730034632927,
+            "dense_score": 0.8444730034632927,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c2",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8432458477712148,
+            "dense_score": 0.8432458477712148,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8422108799146858,
+            "dense_score": 0.8422108799146858,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 18.93250000284752,
+        "latency_ms": 3877.16100000398
+      }
+    },
+    {
+      "case": {
+        "id": "Q11",
+        "question": "Em gặp khó khăn tài chính thì có thể xin hoãn đóng học phí bao lâu?",
+        "expected_source": "hoc_phi.pdf",
+        "expected_page": 2,
+        "evidence": "tối đa 20 ngày",
+        "expected_answer": "Tối đa 20 ngày, cần được phê duyệt"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8864125213960472,
+            "score_type": "cosine"
+          },
+          {
+            "id": 2,
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8718790714526444,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8864125213960472,
+            "dense_score": 0.8864125213960472,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8718790714526444,
+            "dense_score": 0.8718790714526444,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c1",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": ". Sinh viên chịu trách nhiệm cập nhật số tài khoản và tên chủ tài khoản chính xác. Điều 6. Hỗ trợ khác Học bổng khuyến khích học tập không đồng nghĩa với miễn học phí. Sinh viên gặp khó khăn tài chính có thể tìm hiểu chương trình hỗ trợ riêng, có tiêu chí xét duyệt và hồ sơ độc lập. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8598800330048073,
+            "dense_score": 0.8598800330048073,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p3_c1",
+            "source": "hoc_phi.pdf",
+            "page": 3,
+            "text": ". Khoản tiền có thể được chuyển vào tài khoản hoặc bù trừ vào nghĩa vụ tài chính tiếp theo theo lựa chọn được xác nhận. Điều 9. Điều chỉnh hóa đơn Nếu thông tin hóa đơn sai, sinh viên gửi yêu cầu điều chỉnh kèm chứng từ thanh toán. Phòng tài chính kiểm tra hồ sơ trước khi cập nhật thông tin trên hệ thống. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8461191681587675,
+            "dense_score": 0.8461191681587675,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.845756755218378,
+            "dense_score": 0.845756755218378,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 23.523299998487346,
+        "latency_ms": 4091.722299999674
+      }
+    },
+    {
+      "case": {
+        "id": "Q12",
+        "question": "Nếu trường hủy lớp môn học đã đóng tiền thì được hoàn lại bao nhiêu?",
+        "expected_source": "hoc_phi.pdf",
+        "expected_page": 3,
+        "evidence": "hoàn trả 100%",
+        "expected_answer": "100% học phí học phần bị hủy"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Học phí của học phần bị nhà trường hủy được hoàn trả 100% nếu sinh viên đã thanh toán",
+        "sources": [
+          {
+            "id": 2,
+            "source": "hoc_phi.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Miễn giảm và hoàn trả Điều 7. Hỗ trợ giảm học phí Sinh viên thuộc diện hỗ trợ tài chính được duyệt có thể được giảm 25% học phí chuẩn của học kỳ. Việc giảm học phí căn cứ trên hồ sơ hợp lệ và quyết định của bộ phận phụ trách. Điều 8. Hoàn trả học phí Học phí của học phần bị nhà trường hủy được hoàn trả 100% nếu sinh viên đã thanh toán",
+            "score": 0.860204588314117,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8636722947897986,
+            "dense_score": 0.8636722947897986,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p3_c0",
+            "source": "hoc_phi.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Miễn giảm và hoàn trả Điều 7. Hỗ trợ giảm học phí Sinh viên thuộc diện hỗ trợ tài chính được duyệt có thể được giảm 25% học phí chuẩn của học kỳ. Việc giảm học phí căn cứ trên hồ sơ hợp lệ và quyết định của bộ phận phụ trách. Điều 8. Hoàn trả học phí Học phí của học phần bị nhà trường hủy được hoàn trả 100% nếu sinh viên đã thanh toán",
+            "score": 0.860204588314117,
+            "dense_score": 0.860204588314117,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8524766241855578,
+            "dense_score": 0.8524766241855578,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.850623946673413,
+            "dense_score": 0.850623946673413,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8443660063257099,
+            "dense_score": 0.8443660063257099,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 20.13299999816809,
+        "latency_ms": 3984.2525999993086
+      }
+    },
+    {
+      "case": {
+        "id": "Q13",
+        "question": "Em có thể mượn cùng lúc bao nhiêu sách và trong bao lâu?",
+        "expected_source": "quy_che_sinh_vien.pdf",
+        "expected_page": 1,
+        "evidence": "5 cuốn sách trong 21 ngày",
+        "expected_answer": "5 cuốn trong 21 ngày"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Em có thể mượn tối đa 5 cuốn sách trong 21 ngày.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thư viện và tài nguyên học tập Điều 1. Mượn tài liệu Mỗi sinh viên được mượn tối đa 5 cuốn sách trong 21 ngày. Sinh viên cần sử dụng thẻ sinh viên hợp lệ khi thực hiện thủ tục mượn tại quầy hoặc trên hệ thống thư viện. Điều 2. Gia hạn mượn sách Sách có thể được gia hạn thêm 7 ngày nếu chưa có người khác đặt trước. Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3",
+            "score": 0.8727376965489904,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p1_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thư viện và tài nguyên học tập Điều 1. Mượn tài liệu Mỗi sinh viên được mượn tối đa 5 cuốn sách trong 21 ngày. Sinh viên cần sử dụng thẻ sinh viên hợp lệ khi thực hiện thủ tục mượn tại quầy hoặc trên hệ thống thư viện. Điều 2. Gia hạn mượn sách Sách có thể được gia hạn thêm 7 ngày nếu chưa có người khác đặt trước. Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3",
+            "score": 0.8727376965489904,
+            "dense_score": 0.8727376965489904,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p1_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": ". Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3. Sử dụng không gian học tập Sinh viên giữ trật tự trong khu vực tự học, không làm hư hỏng thiết bị và trả lại tài nguyên đúng vị trí. Phòng học nhóm được đăng ký trước trên hệ thống quản lý không gian. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8274818269986006,
+            "dense_score": 0.8274818269986006,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8198957504992853,
+            "dense_score": 0.8198957504992853,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Bảo lưu và hỗ trợ sinh viên Điều 7. Bảo lưu kết quả học tập Thời gian bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt. Sinh viên gửi đơn nêu lý do bảo lưu và các giấy tờ liên quan trước khi tạm dừng học. Điều 8. Quay lại học tập Sinh viên cần gửi yêu cầu quay lại học ít nhất 10 ngày trước khi bắt đầu học kỳ dự kiến",
+            "score": 0.8107816149873418,
+            "dense_score": 0.8107816149873418,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8098879075877108,
+            "dense_score": 0.8098879075877108,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 28.026500003761612,
+        "latency_ms": 3910.0375000052736
+      }
+    },
+    {
+      "case": {
+        "id": "Q14",
+        "question": "Làm mất thẻ sinh viên thì làm lại tốn bao nhiêu?",
+        "expected_source": "quy_che_sinh_vien.pdf",
+        "expected_page": 2,
+        "evidence": "50.000 đồng",
+        "expected_answer": "50.000 đồng"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Làm mất thẻ sinh viên thì làm lại tốn 50.000 đồng.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thẻ sinh viên và hỗ trợ hành chính Điều 4. Cấp lại thẻ Lệ phí cấp lại thẻ sinh viên bị mất là 50.000 đồng. Sinh viên gửi biểu mẫu cấp lại thẻ và xác nhận thông tin cá nhân tại bộ phận hỗ trợ sinh viên. Điều 5. Giấy xác nhận sinh viên Giấy xác nhận sinh viên được xử lý trong 3 ngày làm việc kể từ khi tiếp nhận hồ sơ hợp lệ",
+            "score": 0.8984954628785391,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p2_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thẻ sinh viên và hỗ trợ hành chính Điều 4. Cấp lại thẻ Lệ phí cấp lại thẻ sinh viên bị mất là 50.000 đồng. Sinh viên gửi biểu mẫu cấp lại thẻ và xác nhận thông tin cá nhân tại bộ phận hỗ trợ sinh viên. Điều 5. Giấy xác nhận sinh viên Giấy xác nhận sinh viên được xử lý trong 3 ngày làm việc kể từ khi tiếp nhận hồ sơ hợp lệ",
+            "score": 0.8984954628785391,
+            "dense_score": 0.8984954628785391,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.843365102185909,
+            "dense_score": 0.843365102185909,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c1",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": ". Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày. Đơn xin gia hạn cần được gửi trước thời hạn thanh toán ban đầu và phải được phòng tài chính phê duyệt. Điều 6. Xác nhận giao dịch Sau khi chuyển khoản, sinh viên kiểm tra trạng thái giao dịch trên cổng thông tin. Nếu chưa được ghi nhận, sinh viên liên hệ phòng tài chính và cung cấp mã giao dịch để hỗ trợ đối soát. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8416648325072457,
+            "dense_score": 0.8416648325072457,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p1_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thư viện và tài nguyên học tập Điều 1. Mượn tài liệu Mỗi sinh viên được mượn tối đa 5 cuốn sách trong 21 ngày. Sinh viên cần sử dụng thẻ sinh viên hợp lệ khi thực hiện thủ tục mượn tại quầy hoặc trên hệ thống thư viện. Điều 2. Gia hạn mượn sách Sách có thể được gia hạn thêm 7 ngày nếu chưa có người khác đặt trước. Yêu cầu gia hạn phải được thực hiện trước ngày đến hạn trả sách. Điều 3",
+            "score": 0.8407189483006661,
+            "dense_score": 0.8407189483006661,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p3_c0",
+            "source": "hoc_phi.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Miễn giảm và hoàn trả Điều 7. Hỗ trợ giảm học phí Sinh viên thuộc diện hỗ trợ tài chính được duyệt có thể được giảm 25% học phí chuẩn của học kỳ. Việc giảm học phí căn cứ trên hồ sơ hợp lệ và quyết định của bộ phận phụ trách. Điều 8. Hoàn trả học phí Học phí của học phần bị nhà trường hủy được hoàn trả 100% nếu sinh viên đã thanh toán",
+            "score": 0.8387512721723825,
+            "dense_score": 0.8387512721723825,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 17.68830000219168,
+        "latency_ms": 3901.3014000011026
+      }
+    },
+    {
+      "case": {
+        "id": "Q15",
+        "question": "Em muốn tạm nghỉ học một thời gian thì bảo lưu được mấy kỳ liên tục?",
+        "expected_source": "quy_che_sinh_vien.pdf",
+        "expected_page": 3,
+        "evidence": "2 học kỳ liên tiếp",
+        "expected_answer": "Tối đa 2 học kỳ liên tiếp mỗi lần được duyệt"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Sinh viên được bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt.",
+        "sources": [
+          {
+            "id": 1,
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Bảo lưu và hỗ trợ sinh viên Điều 7. Bảo lưu kết quả học tập Thời gian bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt. Sinh viên gửi đơn nêu lý do bảo lưu và các giấy tờ liên quan trước khi tạm dừng học. Điều 8. Quay lại học tập Sinh viên cần gửi yêu cầu quay lại học ít nhất 10 ngày trước khi bắt đầu học kỳ dự kiến",
+            "score": 0.8846259464593402,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Bảo lưu và hỗ trợ sinh viên Điều 7. Bảo lưu kết quả học tập Thời gian bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt. Sinh viên gửi đơn nêu lý do bảo lưu và các giấy tờ liên quan trước khi tạm dừng học. Điều 8. Quay lại học tập Sinh viên cần gửi yêu cầu quay lại học ít nhất 10 ngày trước khi bắt đầu học kỳ dự kiến",
+            "score": 0.8846259464593402,
+            "dense_score": 0.8846259464593402,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c2",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8751544352729539,
+            "dense_score": 0.8751544352729539,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8514898030538045,
+            "dense_score": 0.8514898030538045,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8477213385940743,
+            "dense_score": 0.8477213385940743,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p2_c0",
+            "source": "hoc_phi.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Thời hạn và gia hạn thanh toán Điều 4. Hạn đóng học phí Sinh viên phải hoàn thành việc đóng học phí trong vòng 30 ngày kể từ ngày bắt đầu học kỳ chính. Thời gian thanh toán cụ thể được hiển thị trên thông báo học phí cá nhân. Điều 5. Gia hạn Sinh viên có hoàn cảnh khó khăn được đề nghị gia hạn đóng học phí tối đa 20 ngày",
+            "score": 0.8442920572706507,
+            "dense_score": 0.8442920572706507,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 25.647700000263285,
+        "latency_ms": 4032.4582000030205
+      }
+    },
+    {
+      "case": {
+        "id": "Q16",
+        "question": "Em cần đạt kết quả học tập thế nào để được nhận hỗ trợ khuyến khích học tập?",
+        "expected_source": "hoc_bong.pdf",
+        "expected_page": 1,
+        "evidence": "3,20 trở lên",
+        "expected_answer": "GPA từ 3,20, rèn luyện từ 80, ít nhất 15 tín chỉ và không điểm F"
+      },
+      "result": {
+        "answerable": true,
+        "answer": "Em cần đạt kết quả học tập tối thiểu 70% để được nhận hỗ trợ khuyến khích học tập.",
+        "sources": [
+          {
+            "id": 2,
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": ". Sinh viên chịu trách nhiệm cập nhật số tài khoản và tên chủ tài khoản chính xác. Điều 6. Hỗ trợ khác Học bổng khuyến khích học tập không đồng nghĩa với miễn học phí. Sinh viên gặp khó khăn tài chính có thể tìm hiểu chương trình hỗ trợ riêng, có tiêu chí xét duyệt và hồ sơ độc lập. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8538576508976949,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo kiểm tra điều kiện và hướng dẫn đăng ký học phần phù hợp. Điều 9. Kênh hỗ trợ Bộ phận hỗ trợ sinh viên tiếp nhận câu hỏi về thủ tục hành chính, đời sống học đường và dịch vụ sinh viên. Các yêu cầu liên quan đến kết quả học tập được chuyển tới phòng đào tạo. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8666456106045468,
+            "dense_score": 0.8666456106045468,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c1",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": ". Sinh viên chịu trách nhiệm cập nhật số tài khoản và tên chủ tài khoản chính xác. Điều 6. Hỗ trợ khác Học bổng khuyến khích học tập không đồng nghĩa với miễn học phí. Sinh viên gặp khó khăn tài chính có thể tìm hiểu chương trình hỗ trợ riêng, có tiêu chí xét duyệt và hồ sơ độc lập. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.8538576508976949,
+            "dense_score": 0.8538576508976949,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Bảo lưu và hỗ trợ sinh viên Điều 7. Bảo lưu kết quả học tập Thời gian bảo lưu kết quả học tập tối đa là 2 học kỳ liên tiếp cho mỗi lần được phê duyệt. Sinh viên gửi đơn nêu lý do bảo lưu và các giấy tờ liên quan trước khi tạm dừng học. Điều 8. Quay lại học tập Sinh viên cần gửi yêu cầu quay lại học ít nhất 10 ngày trước khi bắt đầu học kỳ dự kiến",
+            "score": 0.8492728146332532,
+            "dense_score": 0.8492728146332532,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Nếu hệ thống báo lỗi, sinh viên gửi yêu cầu hỗ trợ kèm mã học phần và ảnh chụp màn hình. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8492163757536296,
+            "dense_score": 0.8492163757536296,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.8440424862584774,
+            "dense_score": 0.8440424862584774,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 21.062799998617265,
+        "latency_ms": 4141.595499997493
+      }
+    },
+    {
+      "case": {
+        "id": "Q17",
+        "question": "Cách sửa động cơ ô tô như thế nào?",
+        "expected_source": null,
+        "expected_page": null,
+        "evidence": null,
+        "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+      },
+      "result": {
+        "answerable": false,
+        "answer": "Tôi không tìm thấy đủ thông tin trong tài liệu để trả lời câu hỏi này.",
+        "sources": [],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.7945999065529777,
+            "dense_score": 0.7945999065529777,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c1",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Việc đăng ký phải phù hợp với các học phần tiên quyết. Điều 2. Điều chỉnh đăng ký Sinh viên được thêm hoặc hủy học phần trong 14 ngày đầu của học kỳ. Sau thời hạn này, mọi yêu cầu điều chỉnh phải được phòng đào tạo xem xét. Việc hủy học phần không tự động làm phát sinh hoàn trả học phí. Điều 3. Xác nhận kết quả Sinh viên cần kiểm tra danh sách lớp học phần trên cổng thông tin trước khi kết thúc thời gian điều chỉnh",
+            "score": 0.7876522379961453,
+            "dense_score": 0.7876522379961453,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.7868310405420167,
+            "dense_score": 0.7868310405420167,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo kiểm tra điều kiện và hướng dẫn đăng ký học phần phù hợp. Điều 9. Kênh hỗ trợ Bộ phận hỗ trợ sinh viên tiếp nhận câu hỏi về thủ tục hành chính, đời sống học đường và dịch vụ sinh viên. Các yêu cầu liên quan đến kết quả học tập được chuyển tới phòng đào tạo. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.7856308589595982,
+            "dense_score": 0.7856308589595982,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Nếu hệ thống báo lỗi, sinh viên gửi yêu cầu hỗ trợ kèm mã học phần và ảnh chụp màn hình. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.7829153576749317,
+            "dense_score": 0.7829153576749317,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 18.565799997304566,
+        "latency_ms": 3074.5795000038925
+      }
+    },
+    {
+      "case": {
+        "id": "Q18",
+        "question": "Giá vé máy bay từ Hà Nội đi Tokyo là bao nhiêu?",
+        "expected_source": null,
+        "expected_page": null,
+        "evidence": null,
+        "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+      },
+      "result": {
+        "answerable": false,
+        "answer": "Tôi không tìm thấy đủ thông tin trong tài liệu để trả lời câu hỏi này.",
+        "sources": [],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c0",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.7786271993222955,
+            "dense_score": 0.7786271993222955,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_phi.pdf_p1_c0",
+            "source": "hoc_phi.pdf",
+            "page": 1,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HP-03 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI QUY ĐỊNH HỌC PHÍ Đơn giá và cách tính học phí Điều 1. Đơn giá tín chỉ Đơn giá học phí chuẩn là 850.000 đồng mỗi tín chỉ đối với sinh viên đại học chính quy. Học phí học kỳ được tính dựa trên số tín chỉ đăng ký và các khoản phí riêng nếu có. Điều 2. Thông báo học phí Phòng tài chính công bố số tiền phải nộp trên cổng sinh viên sau khi kết thúc đợt đăng ký học phần",
+            "score": 0.7749500137623871,
+            "dense_score": 0.7749500137623871,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p2_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 2,
+            "text": ". Trường hợp vắng thi có lý do chính đáng được xem xét theo quy trình riêng. Tài liệu mô phỏng, không phải quy định của một trường thật. 2/3",
+            "score": 0.7698378511185956,
+            "dense_score": 0.7698378511185956,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p2_c0",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A QCSV-04 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI SỔ TAY SINH VIÊN Thẻ sinh viên và hỗ trợ hành chính Điều 4. Cấp lại thẻ Lệ phí cấp lại thẻ sinh viên bị mất là 50.000 đồng. Sinh viên gửi biểu mẫu cấp lại thẻ và xác nhận thông tin cá nhân tại bộ phận hỗ trợ sinh viên. Điều 5. Giấy xác nhận sinh viên Giấy xác nhận sinh viên được xử lý trong 3 ngày làm việc kể từ khi tiếp nhận hồ sơ hợp lệ",
+            "score": 0.763081448739934,
+            "dense_score": 0.763081448739934,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Nếu hệ thống báo lỗi, sinh viên gửi yêu cầu hỗ trợ kèm mã học phần và ảnh chụp màn hình. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.758897553963092,
+            "dense_score": 0.758897553963092,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 20.562199999403674,
+        "latency_ms": 3700.2407999971183
+      }
+    },
+    {
+      "case": {
+        "id": "Q19",
+        "question": "Mật khẩu wifi của trường là gì?",
+        "expected_source": null,
+        "expected_page": null,
+        "evidence": null,
+        "expected_answer": "Không đủ thông tin trong bộ tài liệu."
+      },
+      "result": {
+        "answerable": false,
+        "answer": "Tôi không tìm thấy đủ thông tin trong tài liệu để trả lời câu hỏi này.",
+        "sources": [],
+        "retrieved_contexts": [
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p1_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 1,
+            "text": ". Nếu hệ thống báo lỗi, sinh viên gửi yêu cầu hỗ trợ kèm mã học phần và ảnh chụp màn hình. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8386524839505186,
+            "dense_score": 0.8386524839505186,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_dao_tao.pdf_p3_c2",
+            "source": "quy_che_dao_tao.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo sẽ phản hồi đối với hồ sơ cần bổ sung hoặc điều chỉnh. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8261292324957874,
+            "dense_score": 0.8261292324957874,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p2_c0",
+            "source": "hoc_bong.pdf",
+            "page": 2,
+            "text": "TRƯỜNG ĐẠI HỌC GIẢ LẬP A HB-02 | Phiên bản 1.0 DỮ LIỆU GIẢ LẬP - CHỈ DÙNG KIỂM THỬ AI CHÍNH SÁCH HỌC BỔNG Mức hỗ trợ và chi trả Điều 4. Mức học bổng Học bổng loại xuất sắc có giá trị 8.000.000 đồng mỗi học kỳ. Học bổng loại giỏi có giá trị 5.000.000 đồng và loại khá có giá trị 3.000.000 đồng mỗi học kỳ. Điều 5. Phương thức chi trả Khoản học bổng được chuyển vào tài khoản ngân hàng đã được sinh viên xác nhận trên cổng thông tin",
+            "score": 0.8193043303436438,
+            "dense_score": 0.8193043303436438,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "quy_che_sinh_vien.pdf_p3_c1",
+            "source": "quy_che_sinh_vien.pdf",
+            "page": 3,
+            "text": ". Phòng đào tạo kiểm tra điều kiện và hướng dẫn đăng ký học phần phù hợp. Điều 9. Kênh hỗ trợ Bộ phận hỗ trợ sinh viên tiếp nhận câu hỏi về thủ tục hành chính, đời sống học đường và dịch vụ sinh viên. Các yêu cầu liên quan đến kết quả học tập được chuyển tới phòng đào tạo. Tài liệu mô phỏng, không phải quy định của một trường thật. 3/3",
+            "score": 0.8191163520686283,
+            "dense_score": 0.8191163520686283,
+            "score_type": "cosine"
+          },
+          {
+            "chunk_id": "hoc_bong.pdf_p1_c2",
+            "source": "hoc_bong.pdf",
+            "page": 1,
+            "text": ". Sinh viên đang bảo lưu kết quả học tập không thuộc đối tượng xét của học kỳ bảo lưu. Tài liệu mô phỏng, không phải quy định của một trường thật. 1/3",
+            "score": 0.8182022263380615,
+            "dense_score": 0.8182022263380615,
+            "score_type": "cosine"
+          }
+        ],
+        "retrieval_ms": 19.361500002560206,
+        "latency_ms": 3277.035999999498
+      }
+    }
+  ]
+}
