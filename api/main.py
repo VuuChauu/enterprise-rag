@@ -6,6 +6,7 @@ from pathlib import Path
 from contextlib import asynccontextmanager
 from concurrent.futures import ThreadPoolExecutor
 
+from api.monitoring import install_metrics
 from fastapi import FastAPI, HTTPException, Request
 from ollama import ResponseError
 from httpx import TimeoutException
@@ -159,7 +160,7 @@ app = FastAPI(
     version="1.0.0",
     lifespan=lifespan
 )
-
+install_metrics(app)
 
 @app.get("/")
 async def root():

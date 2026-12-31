@@ -1,4 +1,3 @@
-
 from src.embedding import EmbeddingModel
 from src.vector_store import VectorStore
 

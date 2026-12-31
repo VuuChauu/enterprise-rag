@@ -1,4 +1,4 @@
-
+import os
 import json
 
 from ollama import Client
@@ -39,7 +39,10 @@ class LLMClient:
         self.model_name = model_name
         # Khởi tạo Ollama Client
         self.client = Client(
-            host="http://localhost:11434",
+            host=os.getenv(
+                "RAG_OLLAMA_URL",
+                "http://localhost:11434"
+            ),
             timeout=180.0
         )
 

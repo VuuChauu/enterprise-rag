@@ -1,266 +1,441 @@
-
 import streamlit as st
 
 from frontend.api_client import (
-    RAGAPIClient,
-    APIError
+    APIError,
+    get_health,
+    get_documents,
+    ask_question
 )
 
+
+# ==========================
+# PAGE CONFIGURATION
+# ==========================
 
 st.set_page_config(
-    page_title="Enterprise RAG Assistant",
-    page_icon="📚",
-    layout="wide"
+    page_title="Cổng tra cứu tài liệu",
+    layout="wide",
+    initial_sidebar_state="expanded"
 )
 
-client = RAGAPIClient()
+
+# ==========================
+# STYLES
+# ==========================
+
+st.markdown(
+    """
+    <style>
+
+    .block-container {
+        max-width: 1050px;
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+    }
+
+    h1 {
+        font-size: 2rem !important;
+        font-weight: 650 !important;
+        letter-spacing: -0.7px;
+    }
+
+    h2 {
+        font-size: 1.35rem !important;
+        font-weight: 600 !important;
+    }
+
+    h3 {
+        font-size: 1rem !important;
+        font-weight: 600 !important;
+    }
+
+    section[data-testid="stSidebar"] {
+        border-right: 1px solid #DDE4E0;
+    }
+
+    div.stButton > button {
+        border-radius: 5px;
+    }
+
+    div[data-testid="stForm"] {
+        border-radius: 6px;
+    }
+
+    </style>
+    """,
+    unsafe_allow_html=True
+)
 
 
-if "messages" not in st.session_state:
+# ==========================
+# DOCUMENT TITLES
+# ==========================
 
-    st.session_state.messages = []
+DOCUMENT_TITLES = {
+    "hoc_bong.pdf":
+        "Chính sách học bổng",
+
+    "hoc_phi.pdf":
+        "Quy định học phí",
+
+    "quy_che_dao_tao.pdf":
+        "Quy chế đào tạo",
+
+    "quy_che_sinh_vien.pdf":
+        "Quy chế sinh viên"
+}
 
 
-def render_sidebar():
+def get_filename(path):
 
-    with st.sidebar:
+    return str(path).replace(
+        "\\", "/"
+    ).split("/")[-1]
 
-        st.title("Knowledge Base")
 
-        if st.button("Làm mới kết nối"):
+def get_document_title(source):
+
+    filename = get_filename(source)
+
+    return DOCUMENT_TITLES.get(
+        filename,
+        filename
+    )
+
+
+# ==========================
+# SESSION STATE
+# ==========================
+
+if "history" not in st.session_state:
+
+    st.session_state.history = []
+
+
+if "selected_result" not in st.session_state:
+
+    st.session_state.selected_result = None
+
+
+# ==========================
+# LOAD SYSTEM INFORMATION
+# ==========================
+
+@st.cache_data(
+    ttl=30,
+    show_spinner=False
+)
+def load_system_information():
+
+    return (
+        get_health(),
+        get_documents()
+    )
+
+
+# ==========================
+# SIDEBAR
+# ==========================
+
+with st.sidebar:
+
+    st.subheader("Cổng thông tin học vụ")
+
+    st.caption(
+        "Hệ thống tra cứu tài liệu nội bộ"
+    )
+
+    st.divider()
+
+    st.markdown("**Danh mục tài liệu**")
+
+    try:
+
+        health, documents = (
+            load_system_information()
+        )
+
+        for document in documents:
+
+            source = document.get(
+                "source",
+                ""
+            )
+
+            title = get_document_title(source)
+
+            st.markdown(f"- {title}")
+
+        st.caption(
+            f"{len(documents)} tài liệu hiện có"
+        )
+
+    except APIError:
+
+        st.caption(
+            "Tạm thời chưa thể tải danh mục."
+        )
+
+    st.divider()
+
+    st.markdown("**Tra cứu gần đây**")
+
+    if not st.session_state.history:
+
+        st.caption(
+            "Chưa có lịch sử tra cứu."
+        )
+
+    for index, item in enumerate(
+        st.session_state.history
+    ):
+
+        question = item["question"]
+
+        label = (
+            question[:45] + "..."
+            if len(question) > 45
+            else question
+        )
+
+        if st.button(
+            label,
+            key=f"history_{index}",
+            use_container_width=True
+        ):
+
+            st.session_state.selected_result = (
+                index
+            )
+
+    if st.session_state.history:
+
+        if st.button(
+            "Xóa lịch sử",
+            use_container_width=True
+        ):
+
+            st.session_state.history = []
+
+            st.session_state.selected_result = None
+
             st.rerun()
 
-        if st.button("Cuộc trò chuyện mới"):
 
-            st.session_state.messages = []
-            st.rerun()
+# ==========================
+# MAIN CONTENT
+# ==========================
 
-        st.divider()
+st.title("Tra cứu thông tin")
+
+st.caption(
+    "Tìm kiếm quy định đào tạo, học phí, "
+    "học bổng và các chính sách sinh viên."
+)
+
+st.write("")
+
+
+# ==========================
+# SEARCH FORM
+# ==========================
+
+with st.form(
+    "search_form",
+    clear_on_submit=False
+):
+
+    question = st.text_area(
+        "Nội dung cần tra cứu",
+        placeholder=(
+            "Nhập câu hỏi của bạn tại đây..."
+        ),
+        height=100,
+        max_chars=1000
+    )
+
+    submitted = st.form_submit_button(
+        "Tra cứu",
+        type="primary"
+    )
+
+
+# ==========================
+# PROCESS QUESTION
+# ==========================
+
+if submitted:
+
+    question = question.strip()
+
+    if not question:
+
+        st.warning(
+            "Vui lòng nhập nội dung cần tra cứu."
+        )
+
+    else:
 
         try:
 
-            health = client.get_health()
+            with st.spinner(
+                "Đang tra cứu tài liệu..."
+            ):
 
-            st.success("Backend đang hoạt động")
+                result = ask_question(question)
+
+            st.session_state.history.insert(
+                0,
+                {
+                    "question": question,
+                    "result": result
+                }
+            )
+
+            # Keep the 10 most recent searches
+            st.session_state.history = (
+                st.session_state.history[:10]
+            )
+
+            st.session_state.selected_result = 0
+
+            st.rerun()
 
         except APIError as error:
 
             st.error(str(error))
-            return False
 
-        st.subheader("Thông tin hệ thống")
 
-        st.write(
-            f"Retrieval mode: **{health['mode']}**"
+# ==========================
+# DISPLAY RESULT
+# ==========================
+
+selected = st.session_state.selected_result
+
+if (
+    selected is not None
+    and selected < len(st.session_state.history)
+):
+
+    record = st.session_state.history[selected]
+
+    result = record["result"]
+
+    st.divider()
+
+    st.subheader("Kết quả tra cứu")
+
+    st.caption(record["question"])
+
+    if result.get("answerable"):
+
+        st.markdown(
+            result.get("answer", "")
         )
 
-        st.caption(
-            f"Top K: {health['top_k']} | "
-            f"Candidate K: {health['candidate_k']}"
-        )
-
-        col1, col2 = st.columns(2)
-
-        col1.metric(
-            "Documents",
-            health["total_documents"]
-        )
-
-        col2.metric(
-            "Chunks",
-            health["total_chunks"]
-        )
-
-        st.divider()
-
-        st.subheader("Tài liệu")
-
-        try:
-
-            documents = client.get_documents()
-
-            for document in documents:
-
-                with st.expander(
-                    f"📄 {document['source']}"
-                ):
-
-                    st.write(
-                        f"Số trang: "
-                        f"{len(document['pages'])}"
-                    )
-
-                    st.write(
-                        f"Số chunks: "
-                        f"{document['chunk_count']}"
-                    )
-
-                    st.write(
-                        "Trang đã xử lý:",
-                        document["pages"]
-                    )
-
-        except APIError as error:
-
-            st.warning(str(error))
-
-        st.divider()
-
-        st.caption(
-            "Dữ liệu được cập nhật bằng "
-            "document processing và build index."
-        )
-
-        return True
-
-
-def render_message(message):
-
-    with st.chat_message(message["role"]):
-
-        if "error" in message:
-
-            st.error(message["error"])
-            return
-
-        st.write(message["content"])
-
-        if message["role"] == "assistant":
-
-            if not message.get("answerable", True):
-
-                st.caption(
-                    "Không đủ bằng chứng trong "
-                    "kho tài liệu."
-                )
-
-            sources = message.get("sources", [])
-
-            if sources:
-
-                st.markdown("**Nguồn trích dẫn**")
-
-                for source in sources:
-
-                    title = (
-                        f"[{source['id']}] "
-                        f"{source['source']} "
-                        f"- Trang {source['page']}"
-                    )
-
-                    with st.expander(title):
-
-                        st.write(source["text"])
-
-                        st.caption(
-                            f"Score ({source['score_type']}): "
-                            f"{source['score']:.4f}"
-                        )
-
-            retrieval_ms = message.get(
-                "retrieval_ms", 0
-            )
-
-            latency_ms = message.get(
-                "latency_ms", 0
-            )
-
-            mode = message.get("mode", "")
-
-            st.caption(
-                f"Retrieval: {mode} | "
-                f"Retrieval time: {retrieval_ms:.2f} ms | "
-                f"RAG latency: {latency_ms / 1000:.2f} s"
-            )
-
-
-def main():
-
-    backend_ready = render_sidebar()
-
-    st.title("Enterprise AI Assistant")
-
-    st.caption(
-        "Hỏi đáp thông tin từ tài liệu tiếng Việt "
-        "bằng Retrieval-Augmented Generation."
-    )
-
-    if not st.session_state.messages:
+    else:
 
         st.info(
-            "Bạn có thể hỏi về học phí, học bổng, "
-            "đăng ký tín chỉ hoặc quy chế sinh viên."
+            result.get(
+                "answer",
+                "Chưa tìm thấy thông tin phù hợp "
+                "trong tài liệu hiện có."
+            )
         )
 
-        st.caption(
-            "Bộ tài liệu hiện tại sử dụng dữ liệu giả lập."
+    # ==========================
+    # SOURCES
+    # ==========================
+
+    sources = result.get("sources", [])
+
+    if sources:
+
+        st.write("")
+
+        st.subheader("Tài liệu tham khảo")
+
+        for index, source in enumerate(
+            sources,
+            start=1
+        ):
+
+            filename = source.get(
+                "source",
+                ""
+            )
+
+            title = get_document_title(filename)
+
+            page = source.get("page", "")
+
+            source_id = source.get(
+                "id",
+                index
+            )
+
+            with st.expander(
+                f"[{source_id}] "
+                f"{title} · Trang {page}"
+            ):
+
+                st.caption(
+                    get_filename(filename)
+                )
+
+                st.write(
+                    source.get("text", "")
+                )
+
+    # ==========================
+    # TECHNICAL INFORMATION
+    # ==========================
+
+    with st.expander("Thông tin kỹ thuật"):
+
+        st.write(
+            "Retrieval mode",
+            result.get("mode", "rerank")
         )
 
-    # Display previous messages
-    for message in st.session_state.messages:
+        retrieval_ms = result.get(
+            "retrieval_ms"
+        )
 
-        render_message(message)
+        latency_ms = result.get(
+            "latency_ms"
+        )
 
-    # Receive a new question
-    prompt = st.chat_input(
-        "Nhập câu hỏi về tài liệu...",
-        max_chars=1000,
-        disabled=not backend_ready
+        if retrieval_ms is not None:
+
+            st.write(
+                f"Retrieval latency: "
+                f"{retrieval_ms:.2f} ms"
+            )
+
+        if latency_ms is not None:
+
+            st.write(
+                f"Response time: "
+                f"{latency_ms / 1000:.2f} s"
+            )
+
+
+# ==========================
+# EMPTY STATE
+# ==========================
+
+else:
+
+    st.write("")
+
+    st.markdown("**Nội dung thường được tra cứu**")
+
+    st.markdown(
+        """
+        - Số tín chỉ được đăng ký trong một học kỳ.
+        - Điều kiện xét học bổng khuyến khích học tập.
+        - Thời hạn và quy định đóng học phí.
+        - Quy định bảo lưu kết quả học tập.
+        """
     )
-
-    if prompt is None:
-        return
-
-    question = prompt.strip()
-
-    if not question:
-
-        st.warning("Vui lòng nhập câu hỏi.")
-        return
-
-    # Save the user message
-    user_message = {
-        "role": "user",
-        "content": question
-    }
-
-    st.session_state.messages.append(
-        user_message
-    )
-
-    render_message(user_message)
-
-    # Request answer from FastAPI
-    try:
-
-        with st.spinner("Đang truy xuất tài liệu..."):
-
-            result = client.ask(question)
-
-        assistant_message = {
-            "role": "assistant",
-            "content": result["answer"],
-            "answerable": result["answerable"],
-            "sources": result["sources"],
-            "mode": result["mode"],
-            "retrieval_ms": result["retrieval_ms"],
-            "latency_ms": result["latency_ms"]
-        }
-
-    except APIError as error:
-
-        assistant_message = {
-            "role": "assistant",
-            "error": str(error)
-        }
-
-    # Save the assistant message
-    st.session_state.messages.append(
-        assistant_message
-    )
-
-    st.rerun()
-
-
-if __name__ == "__main__":
-    main()
